@@ -26,7 +26,7 @@ Agent belajar sendiri: LRU saat LRU benar, eviksi MRU saat loop/scan — tanpa d
 
 ### Yang masih harus kulakukan (checklist)
 
-- [ ] Isi link video YouTube (unlisted) di baris pertama notebook
-- [ ] Tulis kesimpulan dengan kata-kata sendiri (poin pemandu sudah ada di notebook)
-- [ ] Rekam presentasi ≤ 5 menit
-- [ ] Upload unlisted → tempel link → kumpulkan
+- [x] Link video YouTube (unlisted) sudah di baris pertama notebook
+- [x] Kesimpulan ditulis sendiri (section 10)
+- [x] Presentasi ≤ 5 menit direkam & diupload unlisted
+- [ ] Kumpulkan (link notebook + video)
